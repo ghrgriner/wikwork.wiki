@@ -1,5 +1,5 @@
 # Review README First
-Before reviewing this page, we recommend reading the [README](https://github.com/ghrgriner/wikwork) of this repository.
+Before reviewing this page, we recommend reading the [README](https://github.com/ghrgriner/wikwork/blob/main/README.md) of this repository.
 
 # Audio File Download Additional Points
 The package allows users to select audio files for download along with
